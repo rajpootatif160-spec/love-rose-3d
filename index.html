@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>I Love You - 3D Multilingual Rose</title>
+  <meta name="description" content="Thousands of floating I love you phrases in 48 languages swirling together in 3D to bloom into a glowing pink rose over a glossy black mirror floor." />
+  <meta property="og:title" content="I Love You - 3D Multilingual Rose" />
+  <meta property="og:description" content="Thousands of floating I love you phrases in 48 languages blooming into a 3D glowing rose." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23000'/%3E%3Ccircle cx='32' cy='26' r='14' fill='%23e3588b'/%3E%3Crect x='30' y='38' width='4' height='18' rx='2' fill='%233eb875'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="scene" aria-label="Interactive 3D rose made of multilingual I love you phrases"></canvas>
+
+  <nav class="hud" aria-label="Camera controls">
+    <div class="pill-bar">
+      <button type="button" class="pill-btn" data-action="replay">Replay</button>
+      <button type="button" class="pill-btn" data-action="mirror">Mirror</button>
+      <button type="button" class="pill-btn" data-action="top">Top View</button>
+      <button type="button" class="pill-btn active" data-action="auto">Auto</button>
+    </div>
+  </nav>
+
+  <div class="hint" id="hint">Drag to orbit · Pinch to zoom</div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
